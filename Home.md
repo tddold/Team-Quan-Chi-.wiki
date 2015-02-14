@@ -1,11 +1,20 @@
+ <p align="center"><a href="http://telerikacademy.com//"><img src="https://github.com/tddold/Telerik-Academy/blob/master/Programming%20with%20C%23/1.%20C%23%20Fundamentals%20I/Presentation/Telerik.png" /></a></p>
+ 
+-<h1 align="center">Team-Quan-Chi</h1>
+
+---
+
+
+1. [Introduction to Programming](https://github.com/tddold/Telerik-Academy/tree/master/Programming%20with%20C%23/1.%20C%23%20Fundamentals%20I/1.%20Intro-Programming-Homework) - ([conditions](https://github.com/TelerikAcademy/CSharp-Part-1/blob/master/1.%20Introduction%20to%20Programming/README.md)) - 10.01.2015
+
 #Welcome to the Team-Quan-Chi- wiki!
 
-###Идеен проект
+##Идеен проект
 
 
-##Важно !!! - Console.SetCursorPosition(20, 10); - При сетване позицията на курсора – първо е колона, второ е реда.
+###Важно !!! - Console.SetCursorPosition(20, 10); - При сетване позицията на курсора – първо е колона, второ е реда.
 1.	Имаме 4 фаила:
-a.	QuanChiRevalation.cs - Maine
+a.	[QuanChiRevalation.cs - Maine](https://github.com/tddold/Team-Quan-Chi-/blob/master/JustAGame/QuanChi/QuanChiRevalation.cs)
 b.	Constants.cs
 c.	PictureFrame.cs
 d.	Position.cs
