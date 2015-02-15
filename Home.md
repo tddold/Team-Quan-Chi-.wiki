@@ -1,15 +1,12 @@
  <p align="center"><a href="http://telerikacademy.com//"><img src="https://github.com/tddold/Telerik-Academy/blob/master/Programming%20with%20C%23/1.%20C%23%20Fundamentals%20I/Presentation/Telerik.png" /></a></p>
  
--<h1 align="center">Team-Quan-Chi</h1>
-
+<h1 align="center">Team-Quan-Chi</h1>
 ---
 
--<h1 align="center">Welcome to the Team-Quan-Chi- wiki!</h1>
-
+<h1 align="center">Welcome to the Team-Quan-Chi- wiki!</h1>
 ---
 
--<h1 align="center">Идеен проект</h1>
-
+<h1 align="center">Идеен проект</h1>
 ---
 
 ###Важно !!! - Console.SetCursorPosition(20, 10); - При сетване позицията на курсора – първо е колона, второ е реда.
